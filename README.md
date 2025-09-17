@@ -1,4 +1,4 @@
-# TLM: Tamil Language Model
+# TCC: Tamil Computing Club
 
 **Powered by Centre of Excellence for AgenticTwins**
 
@@ -6,24 +6,24 @@ Empowering Tamil speakers worldwide with advanced AI technology that understands
 
 ## 🌟 Overview
 
-TLM is an open-source foundational large language model with over 2 billion parameters, built specifically to support Tamil language and culture. This project aims to bridge the digital divide for Tamil speakers by creating AI tools that understand Tamil language, culture, and context.
+TCC is an open-source foundational computing platform built specifically to support Tamil language and culture. This project aims to bridge the digital divide for Tamil speakers by creating computing tools that understand Tamil language, culture, and context.
 
 ## 🎯 Vision
 
-To develop a reliable Tamil-based language model and web application that makes Tamil computing easier, accessible, and useful for everyday tasks.
+To develop a reliable Tamil-based computing platform and web application that makes Tamil computing easier, accessible, and useful for everyday tasks.
 
 ## 🚀 Mission
 
-- To develop Tamil-first LLM applications for education, research, and daily use
+- To develop Tamil-first computing applications for education, research, and daily use
 - To preserve, modernize, and scale Tamil computing for future generations
-- To provide open, secure, and user-friendly Tamil-based AI platforms
+- To provide open, secure, and user-friendly Tamil-based computing platforms
 
 ## 📅 Project Timeline
 
-- **March 2025**: TLM Tamil Project Initiation 🙌
+- **March 2025**: TCC Tamil Project Initiation 🙌
 - **May 2025**: Tamil Language Data Collection begins
-- **July 2025**: Tamil Model training begins
-- **September 2025**: Tamil LLM goes live for Tamil community 🎉
+- **July 2025**: Tamil Computing platform training begins
+- **September 2025**: TCC goes live for Tamil community 🎉
 
 ## 🏗️ Technical Stack
 
@@ -38,12 +38,11 @@ To develop a reliable Tamil-based language model and web application that makes 
 - 🔒 Enterprise-grade security and control
 - ☁️ Flexible deployment options
 - 🔧 API-powered integration capabilities
-- 🏗️ AI-driven Tamil language processing
+- 🏗️ Computing-driven Tamil language processing
 
 ## 📊 Statistics
 
-- **2+ billion parameters**
-- **Tamil primary language focus**
+- **Tamil computing platform focus**
 - **100M+ tested users**
 
 ## 👥 Development Team
@@ -66,12 +65,12 @@ To develop a reliable Tamil-based language model and web application that makes 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/tlm-tamil-language-model.git
+   git clone https://github.com/yourusername/tcc-tamil-computing-club.git
    ```
 
 2. Navigate to the project directory:
    ```bash
-   cd tlm-tamil-language-model
+   cd tcc-tamil-computing-club
    ```
 
 3. Start a local server:
@@ -93,7 +92,7 @@ The website is fully responsive and works seamlessly across:
 
 ## 🤝 Contributing
 
-We welcome contributions from Tamil authors, publishers, educational institutions, and cultural organizations. To build a strong Tamil LLM, we're looking for Tamil language data from:
+We welcome contributions from Tamil authors, publishers, educational institutions, and cultural organizations. To build a strong Tamil computing platform, we're looking for Tamil language data from:
 - Tamil literature
 - Publications
 - Educational content
@@ -101,11 +100,11 @@ We welcome contributions from Tamil authors, publishers, educational institution
 
 ## 📄 License
 
-TLM will be available for both commercial and non-commercial use under a permissive license, focused on serving Tamil communities and promoting Tamil language technology development.
+TCC will be available for both commercial and non-commercial use under a permissive license, focused on serving Tamil communities and promoting Tamil language technology development.
 
 ## 🌍 Impact
 
-TLM serves over 100 million Tamil speakers worldwide, promoting digital Tamil literacy and supporting Tamil cultural preservation in the digital age.
+TCC serves over 100 million Tamil speakers worldwide, promoting digital Tamil literacy and supporting Tamil cultural preservation in the digital age.
 
 ---
 
